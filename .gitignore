@@ -1,0 +1,21 @@
+# secrets and local config
+.env
+.env.*
+*.key
+*.pem
+.claude/
+
+# local caches and downloads
+flags/
+yt-dlp.exe
+*.exe
+node_modules/
+
+# backups and recordings
+*.backup*.html
+*.mp4
+*.webm
+
+# OS junk
+Thumbs.db
+.DS_Store
